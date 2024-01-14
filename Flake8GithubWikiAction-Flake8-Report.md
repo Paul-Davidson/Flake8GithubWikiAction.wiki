@@ -20,5 +20,5 @@ pie title
 #### test-files/bad_file.py
 
 |Location|Code|Message|
-|--|--|--|--|
+|--|--|--|
 |Line 1, Column 1|F821|undefined name 'unicode'|
