@@ -21,4 +21,4 @@ pie title
 
 |Location|Code|Message|
 |--|--|--|
-|Line 1, Column 1|F821|undefined name 'unicode'|
+|Line 3, Column 7|E999|SyntaxError: invalid syntax|
